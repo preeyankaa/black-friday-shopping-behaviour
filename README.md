@@ -13,5 +13,5 @@ Python, Pandas, NumPy, Matplotlib, Seaborn
 - Occupation 4 contributes the highest total sales.
 
 ### Files
-- `dataset/` – Dataset
+
 
