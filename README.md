@@ -14,4 +14,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn
 
 ### Files
 - `dataset/` – Dataset
-- `black_friday_analysis.ipynb` – Data analysis and visualizations
+
